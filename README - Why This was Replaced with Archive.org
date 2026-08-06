@@ -1,5 +1,10 @@
+GITHUB Default File URL: url inconvenient
 1. Github URL has a variable called "blob" that cannot be shortened or removed.
 2. Using the default Github file URL to use on websites makes the file URL long and messy.
 
+GITHUB Alt File URL: workflow inconvenient
 3. An alternative URL can be created, called "tag", for the repo.
 4. This will add many additional steps to setup, to manage, and to teach new members how to deal with the repo.
+
+ARCHIVE.org File URL: simple
+5. upload and right click for "copy image address"
